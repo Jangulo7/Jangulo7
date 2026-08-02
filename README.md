@@ -1,6 +1,6 @@
 # Johanna Angulo
 
-**AI evaluation & safety.** I build the evidence that makes AI systems trustworthy — evaluation
+**AI evaluation & AI safety.** I build the evidence that makes AI systems trustworthy — evaluation
 pipelines, safety benchmarks, red-teaming, and the contamination controls that decide whether a
 benchmark number means anything.
 
