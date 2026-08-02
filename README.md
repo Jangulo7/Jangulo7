@@ -1,16 +1,60 @@
-## Hi there 👋
+# Johanna Angulo
 
-<!--
-**Jangulo7/Jangulo7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI evaluation & safety.** I build the evidence that makes AI systems trustworthy — evaluation
+pipelines, safety benchmarks, red-teaming, and the contamination controls that decide whether a
+benchmark number means anything.
 
-Here are some ideas to get you started:
+PhD candidate in Intelligent Systems, working on a neuro-symbolic multi-agent system for variant prioritization in ultra-rare disease, and the contamination-controlled benchmarks needed to trust it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## What I work on
+
+**Benchmark validity.** Memorization and reasoning produce the same output on a passing benchmark,
+and we then attribute that output to reasoning. Most of my research is about designing evaluations
+where that confusion is impossible — stratified cohorts, phenotype-similar distractors, temporal
+splits, held-out regeneration procedures.
+
+**Agentic evaluation.** Multi-agent systems where the action surface, not the text output, is what
+needs containing.
+
+**Evidence-generating governance.** Governance artifacts that are produced by running tests, not
+written by hand.
+
+---
+
+## Public work
+
+| | |
+|---|---|
+| [**contamination-disclosure**](https://github.com/Jangulo7/contamination-disclosure) | A four-type taxonomy of benchmark contamination and four fields to publish alongside any score. CC BY 4.0 — copy it, adapt it, put it in your model card. |
+| [**geno_agent_thesis**](https://github.com/Jangulo7/geno_agent_thesis) | Agentic multi-agent RAG for causal gene prioritization in rare Mendelian disease. Master's-thesis defence snapshot (n = 75 cohort, 16-cell architecture factorial), frozen at tag `thesis-v1-defended`. |
+| [**clef_jaimage_2025**](https://github.com/Jangulo7/clef_jaimage_2025) | JJ-VMed — multimodal concepts, captions and explainability for medical images. ImageCLEFmed Caption, CLEF 2025. |
+| [**med_explain_ja**](https://github.com/Jangulo7/med_explain_ja) | Medical explainability task. |
+
+**Open benchmark datasets** — [GenoAgent Benchmark](https://doi.org/10.6084/m9.figshare.32814449)
+(stratified rare-disease cohort, n = 1,047) and
+[GenoAgent Benchmark (Hard)](https://doi.org/10.6084/m9.figshare.32816468)
+(phenotype-similar distractor variant). Both CC BY 4.0.
+
+**Talk** — *The model passed, but should we believe it? Contamination, memorization and
+trustworthy safety evaluations*, 2026.
+[doi.org/10.5281/zenodo.21750018](https://doi.org/10.5281/zenodo.21750018)
+
+---
+
+## A note on what's private
+
+Most of my active research lives in private repositories until the corresponding papers are
+published. That currently includes a contamination-controlled benchmark for multimodal scientific
+summarization, and PhD gene-prioritization work (n = 1,047 cohort,
+annotation-overlap deconfounding, publication-recency stratification, LLM-family ablation).
+
+They open on publication. In the pipeline for the rest of 2026:
+
+- Two preprints on contamination-controlled evaluation
+- An open Spanish-language safety benchmark, with harm categories grounded in EU AI Act rather than US content policy — **native-speaker annotators welcome, contributors
+  credited as co-authors** ([get in touch](https://jangulo.com/#contact))
+
+---
+
