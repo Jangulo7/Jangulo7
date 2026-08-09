@@ -23,7 +23,7 @@ written by hand.
 
 ---
 
-## Public work
+## Work
 
 | | |
 |---|---|
