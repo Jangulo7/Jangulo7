@@ -27,8 +27,8 @@ written by hand.
 
 | | |
 |---|---|
-| [**contamination-disclosure**](https://github.com/Jangulo7/contamination-disclosure) | A four-type taxonomy of benchmark contamination and four fields to publish alongside any score. CC BY 4.0 — copy it, adapt it, put it in your model card. |
-| [**geno_agent_thesis**](https://github.com/Jangulo7/geno_agent_thesis) | Agentic multi-agent RAG for causal gene prioritization in rare Mendelian disease. Master's-thesis defence snapshot (n = 75 cohort, 16-cell architecture factorial), frozen at tag `thesis-v1-defended`. |
+| [**contamination-disclosure**](https://github.com/Jangulo7/contamination-disclosure-paper) | Benchmark Contamination: A Taxonomy by Defeated Mitigation — code and data. A five-type taxonomy of benchmark contamination and four fields to publish alongside any score. CC BY 4.0 — copy it, adapt it, put it in your model card. |
+| [**geno_agent_thesis**](https://github.com/Jangulo7/geno_agent_thesis) | Agentic multi-agent RAG for causal gene prioritization in rare Mendelian disease (n = 75 cohort, 16-cell architecture factorial), frozen at tag `thesis-v1-defended`. |
 | [**clef_jaimage_2025**](https://github.com/Jangulo7/clef_jaimage_2025) | JJ-VMed — multimodal concepts, captions and explainability for medical images. ImageCLEFmed Caption, CLEF 2025. |
 | [**med_explain_ja**](https://github.com/Jangulo7/med_explain_ja) | Medical explainability task. |
 
