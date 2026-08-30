@@ -28,7 +28,7 @@ written by hand.
 | | |
 |---|---|
 | [**contamination-disclosure**](https://github.com/Jangulo7/contamination-disclosure-paper) | Benchmark Contamination: A Taxonomy by Defeated Mitigation — code and data. A five-type taxonomy of benchmark contamination and four fields to publish alongside any score. CC BY 4.0 — copy it, adapt it, put it in your model card. |
-| [**geno_agent**](https://github.com/Jangulo7/geno_agent_thesis) | Agentic multi-agent RAG for causal gene prioritization in rare Mendelian disease. |
+| [**geno_agent**](https://github.com/Jangulo7/geno_agent_thesis) | Agentic multi-agent RAG for causal gene prioritization in rare Mendelian disease. Benchmark Contamination in Rare-Disease Gene Prioritisation: Annotation-Overlap Stratification and Clustered Inference on 1,047 Cases from 415 Publications. The substrate is rare-disease genomics. The result is about measurement/evaluation. |
 | [**clef_jaimage_2025**](https://github.com/Jangulo7/clef_jaimage_2025) | JJ-VMed — multimodal concepts, captions and explainability for medical images. ImageCLEFmed Caption, CLEF 2025. |
 
 
