@@ -1,60 +1,65 @@
 # Johanna Angulo
 
-**AI evaluation & AI safety.** I build the evidence that makes AI systems trustworthy — evaluation
-pipelines, safety benchmarks, red-teaming, and the contamination controls that decide whether a
-benchmark number means anything.
+**AI evaluation & AI safety.** I build the evidence that decides whether a benchmark number
+means anything — contamination controls, safety evaluation pipelines, red-teaming, and
+disclosure artifacts.
 
-PhD candidate in Intelligent Systems, working on a neuro-symbolic multi-agent system for variant prioritization in ultra-rare disease, and the contamination-controlled benchmarks needed to trust it.
+PhD candidate in Intelligent Systems (Madrid). Thesis: a neuro-symbolic multi-agent system for
+variant prioritisation in ultra-rare disease — and the contamination-controlled benchmarks
+needed to trust it.
 
 ---
 
 ## What I work on
 
-**Benchmark validity.** Memorization and reasoning produce the same output on a passing benchmark,
-and we then attribute that output to reasoning. Most of my research is about designing evaluations
-where that confusion is impossible — stratified cohorts, phenotype-similar distractors, temporal
-splits, held-out regeneration procedures.
+**Benchmark validity.** Memorisation and reasoning produce the same output on a passing
+benchmark, and the output then gets attributed to reasoning. Most of my work is designing
+evaluations where that confusion is impossible: stratified cohorts, phenotype-similar
+distractors, temporal splits, held-out regeneration.
 
-**Agentic evaluation.** Multi-agent systems where the action surface, not the text output, is what
-needs containing.
+**Contamination control and disclosure.** A score is a joint property of the model, the harness,
+the elicitation budget, the sampled population, and contamination status — leaderboards publish
+two of those five. I work on the taxonomy, the measurement, and the score-side artifact that
+closes the gap.
 
-**Evidence-generating governance.** Governance artifacts that are produced by running tests, not
-written by hand.
+**Red-teaming and judge reliability.** Adversarial evaluation of both the system under test and
+the grader scoring it, including inter-rater reliability on human and LLM judges. An evaluation
+is only as trustworthy as its rubric applies consistently.
+
+**EU AI Act operationalisation.** Turning Articles 9, 15 and 55 obligations — risk management,
+robustness, systemic-risk model evaluation — into pipelines that emit auditable evidence, rather
+than compliance prose written after the fact.
 
 ---
 
-## Work
+## Selected work
 
-| | |
-|---|---|
-| [**contamination-disclosure**](https://github.com/Jangulo7/contamination-disclosure-paper) | Benchmark Contamination: A Taxonomy by Defeated Mitigation — code and data. A five-type taxonomy of benchmark contamination and four fields to publish alongside any score. CC BY 4.0 — copy it, adapt it, put it in your model card. |
-| [**geno_agent**](https://github.com/Jangulo7/geno_agent_thesis) | Agentic multi-agent RAG for causal gene prioritization in rare Mendelian disease. Benchmark Contamination in Rare-Disease Gene Prioritisation: Annotation-Overlap Stratification and Clustered Inference on 1,047 Cases from 415 Publications. The substrate is rare-disease genomics. The result is about measurement/evaluation. |
-| [**clef_jaimage_2025**](https://github.com/Jangulo7/clef_jaimage_2025) | JJ-VMed — multimodal concepts, captions and explainability for medical images. ImageCLEFmed Caption, CLEF 2025. |
+| Repository | What it is | Paper / artifact |
+|---|---|---|
+| [**contamination-disclosure-paper**](https://github.com/Jangulo7/contamination-disclosure-paper) | Five-type contamination taxonomy organised by the *mitigation each type defeats* (direct, derivative, temporal, distributional, acquired), operationalised as a four-field disclosure protocol where `unknown` is a valid entry. Ships a JSON Schema, validator, worked examples, and the pre-registered audit instrument. CC BY 4.0 — copy it into your model card. | *Benchmark Contamination: A Taxonomy Organized by Defeated Mitigation* — [arXiv:‹id›](‹arxiv-url›) |
+| [**safety-eval-pipeline**](https://github.com/Jangulo7/safety-eval-pipeline) | Runs AISI Inspect safety benchmarks across multiple models under identical conditions — same items, same generation parameters, same grader — and fails the build when a model breaches a threshold. Per-benchmark reporting, scores broken out by the dataset's own categories, ranking by threshold violations rather than a composite. | Repository + run logs |
+| [**geno_agent**](https://github.com/Jangulo7/geno_agent) | Agentic multi-agent RAG for causal gene prioritisation in rare Mendelian disease, evaluated under annotation-overlap stratification with clustered inference over 1,047 cases from 415 publications. The substrate is genomics; the result is about measurement. | *Benchmark Contamination in Rare-Disease Gene Prioritisation* — [preprint](‹link›)<br>Benchmark paper — [bioRxiv ‹doi›](‹doi-url›) |
+| [**clef_jaimage_2025**](https://github.com/Jangulo7/clef_jaimage_2025) | JJ-VMed — multimodal concept detection, captioning and explainability for medical images. | ImageCLEFmed Caption, CLEF 2025 — [working notes](‹ceur-url›) |
+
+**Open benchmark datasets.**
+[GenoAgent Benchmark](https://doi.org/10.6084/m9.figshare.32814449) — annotation-overlap-flagged
+rare-disease cohort, n = 1,047 · [GenoAgent Benchmark (Hard)](https://doi.org/10.6084/m9.figshare.32816468)
+— phenotype-similar distractor variants. Both CC BY 4.0.
 
 
-**Open benchmark datasets** — [GenoAgent Benchmark](https://doi.org/10.6084/m9.figshare.32814449)
-(stratified rare-disease cohort, n = 1,047) and
-[GenoAgent Benchmark (Hard)](https://doi.org/10.6084/m9.figshare.32816468)
-(phenotype-similar distractor variant). Both CC BY 4.0.
-
-**Talk** — *The model passed, but should we believe it? Contamination, memorization and
-trustworthy safety evaluations*, 2026.
-[doi.org/10.5281/zenodo.21750018](https://doi.org/10.5281/zenodo.21750018)
 
 ---
 
 ## A note on what's private
 
-Most of my active research lives in private repositories until the corresponding papers are
-published. That currently includes a contamination-controlled benchmark for multimodal scientific
-summarization, and PhD gene-prioritization work (n = 1,047 cohort,
-annotation-overlap deconfounding, publication-recency stratification, LLM-family ablation).
+Most active research lives in private repositories until the corresponding paper is public.
+That currently includes a contamination-controlled benchmark for multimodal scientific
+summarisation, and the PhD gene-prioritisation work still under review (annotation-overlap
+deconfounding, publication-recency stratification, LLM-family ablation). They open on publication.
 
-They open on publication. In the pipeline for the rest of 2026:
+In the pipeline for the rest of 2026:
 
 - Two preprints on contamination-controlled evaluation
-- An open Spanish-language safety benchmark, with harm categories grounded in EU AI Act rather than US content policy — **native-speaker annotators welcome, contributors
-  credited as co-authors** ([get in touch](https://jangulo.com/#contact))
-
----
-
+- An open Spanish-language safety benchmark, with harm categories grounded in the EU AI Act
+  rather than US content policy — **native-speaker annotators welcome, contributors credited as
+  co-authors** ([get in touch](https://jangulo.com/#contact))
