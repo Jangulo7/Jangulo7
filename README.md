@@ -1,6 +1,6 @@
 # Johanna Angulo
 
-**AI evaluation & AI safety.** I build the evidence that decides whether a benchmark number
+**AI Evaluation & AI Safety.** I build the evidence that decides whether a benchmark number
 means anything — contamination controls, safety evaluation pipelines, red-teaming, and
 disclosure artifacts.
 
@@ -41,10 +41,6 @@ than compliance prose written after the fact.
 | [**geno_agent**](https://github.com/Jangulo7/geno_agent) | Agentic multi-agent RAG for causal gene prioritisation in rare Mendelian disease, evaluated under annotation-overlap stratification with clustered inference over 1,047 cases from 415 publications. The substrate is genomics; the result is about measurement. | *Benchmark Contamination in Rare-Disease Gene Prioritisation* — in review, 2026<br>Code and analysis: [10.5281/zenodo.22182323](https://doi.org/10.5281/zenodo.22182323) |
 | [**clef_jaimage_2025**](https://github.com/Jangulo7/clef_jaimage_2025) | JJ-VMed — multimodal concept detection, captioning and explainability for medical images. | [*JJ-VMed*, ImageCLEFmed Caption, CLEF 2025 working notes](https://ceur-ws.org/Vol-4038/paper_179.pdf) (CEUR-WS Vol-4038) |
 
-**Peer-reviewed, CLEF 2025 working notes (CEUR-WS Vol-4038), first author.**
-[AQAMS and AQAMS2 — multi-agent biomedical question answering](https://ceur-ws.org/Vol-4038/paper_7.pdf)
-· [Agentic MCS — multilingual clinical summarisation, EN/ES/FR/PT](https://ceur-ws.org/Vol-4038/paper_8.pdf)
-· [JJ-VMed — concepts, captions and explainability for medical images](https://ceur-ws.org/Vol-4038/paper_179.pdf)
 
 **Open benchmark datasets.**
 [GenoAgent Benchmark](https://doi.org/10.6084/m9.figshare.32814449) — annotation-overlap-flagged
@@ -65,7 +61,5 @@ on publication.
 
 In the pipeline for the rest of 2026:
 
-- A reliability and construct-validity study of a dark-pattern benchmark, pre-registered on OSF
 - An open Spanish-language safety benchmark, with harm categories grounded in the EU AI Act
-  rather than US content policy — **native-speaker annotators welcome, contributors credited as
-  co-authors** ([get in touch](https://jangulo.com/#contact))
+  rather than US content policy — **native-speaker annotators welcome** ([get in touch](https://jangulo.com/#contact))
