@@ -43,9 +43,9 @@ than compliance prose written after the fact.
 
 
 **Open benchmark datasets.**
-[GenoAgent Benchmark](https://doi.org/10.6084/m9.figshare.32814449) — annotation-overlap-flagged
-rare-disease cohort, n = 1,047 · [GenoAgent Benchmark (Hard)](https://doi.org/10.6084/m9.figshare.32816468)
-— phenotype-similar distractor variants. Both CC BY 4.0.
+[A Stratified Rare-Disease Benchmark Cohort for Literature-Based Causal Gene Prioritisation](https://doi.org/10.6084/m9.figshare.32814449)
+— n = 1,047, with a flag for annotation overlap · [A Phenotype-Similar Distractor Variant](https://doi.org/10.6084/m9.figshare.32816468)
+— the same cases with harder distractors. Both CC BY 4.0.
 Described in *An annotation-overlap-flagged rare-disease gene-prioritisation benchmark and PMC index recipe*
 — bioRxiv preprint ([10.64898/2026.08.30.748028](https://doi.org/10.64898/2026.08.30.748028)), Sep 2026.
 
